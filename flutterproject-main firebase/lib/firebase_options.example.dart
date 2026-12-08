@@ -23,29 +23,29 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyD6A6-qgogZbZDPtWe8DFiW6grNb_1Ffm4',
-    appId: '1:172907853249:web:dda92c8c33b528b1d0ab40',
-    messagingSenderId: '172907853249',
-    projectId: 'flutter-project-51ed8',
-    authDomain: 'flutter-project-51ed8.firebaseapp.com',
-    storageBucket: 'flutter-project-51ed8.firebasestorage.app',
-    measurementId: 'G-YLSX8MDZRF',
+    apiKey: 'REMPLACE_PAR_CLE_WEB',
+    appId: 'REMPLACE_PAR_APP_ID_WEB',
+    messagingSenderId: 'REMPLACE',
+    projectId: 'REMPLACE',
+    authDomain: 'REMPLACE.firebaseapp.com',
+    storageBucket: 'REMPLACE.firebasestorage.app',
+    measurementId: 'REMPLACE',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA47blMET8AaI_QfP1EoEO_PSA4WpEcxmY',
-    appId: '1:172907853249:ios:00407fc8a655d569d0ab40',
-    messagingSenderId: '172907853249',
-    projectId: 'flutter-project-51ed8',
-    storageBucket: 'flutter-project-51ed8.firebasestorage.app',
+    apiKey: 'REMPLACE_PAR_CLE_IOS',
+    appId: 'REMPLACE_PAR_APP_ID_IOS',
+    messagingSenderId: 'REMPLACE',
+    projectId: 'REMPLACE',
+    storageBucket: 'REMPLACE.firebasestorage.app',
     iosBundleId: 'com.example.flutterproject',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDRgAekLq1hnyd-IcF9LeQiHmMbsPz9oUk',
-    appId: '1:172907853249:android:e19091b998c08ce8d0ab40',
-    messagingSenderId: '172907853249',
-    projectId: 'flutter-project-51ed8',
-    storageBucket: 'flutter-project-51ed8.firebasestorage.app',
+    apiKey: 'REMPLACE_PAR_CLE_ANDROID',
+    appId: 'REMPLACE_PAR_APP_ID_ANDROID',
+    messagingSenderId: 'REMPLACE',
+    projectId: 'REMPLACE',
+    storageBucket: 'REMPLACE.firebasestorage.app',
   );
 }

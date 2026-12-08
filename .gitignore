@@ -20,6 +20,16 @@
 **/chroma_db/
 **/ollama_backend/data/
 
+# Secret keys — kept on this machine, not in Git
+**/.env
+**/.env.*
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+**/supabase_config.dart
+**/*-firebase-adminsdk-*.json
+**/serviceAccount*.json
+
 # Editors
 **/.idea/
 *.iml
